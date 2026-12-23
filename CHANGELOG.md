@@ -13,6 +13,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - README: images / tags / versions section at the top (like ambed-xlxd-docker); release notes link to it
+- v3 image: n0mjs710/hblink3 `f9292c2` -> `08de795` (#16): OpenBridge pads DMRD to 55 bytes and refuses unit
+  calls from systems not in `UNIT`, opt-in `LOGIN: DMRC` per SERVER system (default stays `HBP`; no config
+  change needed), and the dashboard survives browsers joining mid-broadcast
 
 
 ## [3.0.0-2] - 2026-11-14
