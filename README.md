@@ -31,7 +31,7 @@ Ubuntu 24.04, `3.0.0-2` the first on Alpine. Before 2026-11-09 `:latest` was the
 ### versions
 
 v3 image:
-- HBlink3 + dashboard: [n0mjs710/hblink3](https://github.com/n0mjs710/hblink3) `f9292c2` (past v3.0.0 - the
+- HBlink3 + dashboard: [n0mjs710/hblink3](https://github.com/n0mjs710/hblink3) `08de795` (past v3.0.0 - the
   tag predates XLX support)
 - parrot: `playback.py` from [lz5pn/HBlink3](https://github.com/lz5pn/HBlink3) `23a260e`, Twisted 24.3.0
 - Python: 3.12 (Alpine's)
