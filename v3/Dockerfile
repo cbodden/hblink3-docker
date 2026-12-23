@@ -8,7 +8,7 @@ ARG TARGETARCH
 ARG S6_OVERLAY_VERSION=3.2.3.2 S6_OVERLAY_INST=/src/S6
 ARG S6_OVERLAY_ADDRESS=https://github.com/just-containers/s6-overlay/releases/download/v
 ## n0mjs710/hblink3 main - v3.0.0 predates XLX support, so this is pinned past it
-ARG HBLINK_GIT_REF=f9292c24eba1de6172c80ddd29f364b2a92dd271
+ARG HBLINK_GIT_REF=08de795e307224c7f375f316727f9039184a5392
 ## lz5pn/HBlink3 - only its playback.py (parrot) is used, v3 archived it
 ARG PARROT_GIT_REF=23a260e8def6a118d6cf850954d9d475f1d78177
 
